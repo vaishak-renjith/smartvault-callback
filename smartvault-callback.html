@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>SmartVault OAuth Callback</h3>
+<script>
+  const code = new URLSearchParams(window.location.search).get("code");
+  document.body.innerHTML += "<pre>Code: " + code + "</pre>";
+</script>
+</body>
+</html>
